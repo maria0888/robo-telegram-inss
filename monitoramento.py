@@ -13,10 +13,10 @@ from cryptography.fernet import Fernet
 # CONFIGURAÇÕES DE LINKS, TOKENS E SEGURANÇA (Seguras para o Render/GitHub)
 # ==============================================================================
 # O código tenta puxar do servidor. Se não achar (como no seu PC), usa o padrão.
-LINK_GOOGLE_SHEETS = os.getenv("LINK_GOOGLE_SHEETS", "https://docs.google.com/spreadsheets/d/1j1BsqPjNvK-lk6CTN9wiLzcyxBw3XQHWDgHN2hBXGLg/edit?usp=sharing")
+LINK_GOOGLE_SHEETS = os.getenv("LINK_GOOGLE_SHEETS",)
 TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN", "SEU_TOKEN_AQUI_APENAS_PARA_TESTE_LOCAL")
-TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "-1004427213506")
-SENHA_MESTRA_TEXTO = os.getenv("SENHA_MESTRA_TEXTO", "Senha@2025")
+TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID")
+SENHA_MESTRA_TEXTO = os.getenv("SENHA_MESTRA_TEXTO")
 
 # Chave interna para o robô trancar o arquivo na memória dele
 CHAVE_INTERNA = Fernet.generate_key()
